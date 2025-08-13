@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-bloodRed: 204, 0, 0;
+    --color-lightRed: 255, 204, 204;
+    --color-darkRed: 153, 0, 0;
+  }
+}
+
+@layer utilities {
+  .text-bloodRed {
+    color: rgb(var(--color-bloodRed));
+  }
+  .bg-bloodRed {
+    background-color: rgb(var(--color-bloodRed));
+  }
+  .border-bloodRed {
+    border-color: rgb(var(--color-bloodRed));
+  }
+  
+  .text-lightRed {
+    color: rgb(var(--color-lightRed));
+  }
+  .bg-lightRed {
+    background-color: rgb(var(--color-lightRed));
+  }
+  
+  .text-darkRed {
+    color: rgb(var(--color-darkRed));
+  }
+  .bg-darkRed {
+    background-color: rgb(var(--color-darkRed));
+  }
+  .border-darkRed {
+    border-color: rgb(var(--color-darkRed));
+  }
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
